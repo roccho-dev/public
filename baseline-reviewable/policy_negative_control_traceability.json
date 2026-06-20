@@ -1,0 +1,124 @@
+{
+  "executedControlCount": 14,
+  "plannedClassCount": 13,
+  "plannedToExecuted": [
+    {
+      "executed": [
+        "missing-deny-edge"
+      ],
+      "notes": "Required edge-kind gate blocks when deny evidence is omitted.",
+      "planned": "dropped-deny-edge",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "missing-obligation-edge",
+        "obligation-quoted-antipattern-gap-detected"
+      ],
+      "notes": "Missing obligation blocks; quoted anti-pattern false positive is exposed as a remaining gap.",
+      "planned": "weakened-obligation-edge",
+      "status": "executed-pass-with-gap"
+    },
+    {
+      "executed": [
+        "missing-activation-edge"
+      ],
+      "notes": "Required edge-kind gate blocks when activation evidence is omitted.",
+      "planned": "missing-activation-edge",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "edge-source-spans-validate",
+        "removed-source-span-detected"
+      ],
+      "notes": "Harness validates source spans exist and detects removed span mutation.",
+      "planned": "removed-source-span",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "wrong-line-source-span-detected"
+      ],
+      "notes": "Harness detects source span line outside source file bounds.",
+      "planned": "wrong-line-source-span",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "source-node-hashes-validate",
+        "stale-source-node-detected"
+      ],
+      "notes": "Harness validates source hashes and detects stale hash mutation.",
+      "planned": "stale-source-node",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "consumer-doc-path-refs-not-active"
+      ],
+      "notes": "Documentation/path refs are not classified as active runtime candidates.",
+      "planned": "consumer-ref-false-positive",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "consumer-indirect-active-gap-detected"
+      ],
+      "notes": "Indirect active runtime reference is not detected; the gap is now explicit.",
+      "planned": "consumer-ref-false-negative",
+      "status": "gap-detected-pass"
+    },
+    {
+      "executed": [
+        "active-consumer-ref-blocks"
+      ],
+      "notes": "Direct active consumer ref still blocks.",
+      "planned": "active-consumer-ref-blocks",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "source-file-with-no-edges"
+      ],
+      "notes": "Coverage gate blocks source without semantic edge.",
+      "planned": "source-without-semantic-edge",
+      "status": "executed-pass"
+    },
+    {
+      "executed": [
+        "authority-currentness-gaps-detected"
+      ],
+      "notes": "Suspicious authority edges from superseded/generated/evidence/quoted material are exposed.",
+      "planned": "superseded-generated-evidence-authority",
+      "status": "gap-detected-pass"
+    },
+    {
+      "executed": [
+        "authority-currentness-gaps-detected"
+      ],
+      "notes": "Quoted anti-pattern authority text is exposed as suspicious.",
+      "planned": "quoted-antipattern-authority",
+      "status": "gap-detected-pass"
+    },
+    {
+      "executed": [
+        "wrong-line-source-span-detected"
+      ],
+      "notes": "Present but invalid source span target is detected.",
+      "planned": "source-span-target-validation",
+      "status": "executed-pass"
+    }
+  ],
+  "policyRef": "334997669f1889a8e2658730c616d2d4510d4536",
+  "purpose": "Reconcile planned negative-control classes with the executed synthetic harness controls.",
+  "remainingControlGaps": [
+    "indirect active runtime policy references are still not classified as active by the baseline extractor",
+    "quoted anti-pattern obligations are still extracted by the heuristic and need typed semantics to suppress",
+    "superseded/generated/evidence/quoted authority material is exposed but not automatically excluded from current authority",
+    "wrong-file source span target still needs a fixture beyond wrong-line bounds",
+    "cross-file conflicting edges and supersession precedence remain future controls"
+  ],
+  "scope": "synthetic fixture controls; not deletion readiness",
+  "type": "policy.negativeControlTraceability.v1"
+}

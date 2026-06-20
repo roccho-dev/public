@@ -1,0 +1,13 @@
+{
+  "kind": "policy.semanticGraphBaseline.reviewableInput.v1",
+  "threadFunction": "impl-review",
+  "policyRef": "334997669f1889a8e2658730c616d2d4510d4536",
+  "opsProposalRef": "proposal/project-source-transport-route-repair-260620",
+  "opsCommit": "d856b5688d7d4e45d641c61e31078c82f68a9d85",
+  "adrsProposalRef": "proposal/gen2-handoff-evidence-260620",
+  "adrsCommit": "fee3bc1f15d58fdd6962c0cd468e0485cd1ae506",
+  "decision": "BLOCK",
+  "projectSourceProof": false,
+  "canonicalSsot": false,
+  "requiredReadback": "GEN2_REVIEWABLE_BASELINE_READBACK.json"
+}

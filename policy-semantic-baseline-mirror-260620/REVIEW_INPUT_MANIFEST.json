@@ -1,0 +1,34 @@
+{
+  "kind": "policy.semanticGraphBaseline.reviewInput.v1",
+  "threadFunction": "impl-review",
+  "policyRef": "334997669f1889a8e2658730c616d2d4510d4536",
+  "opsProposalRef": "proposal/project-source-transport-route-repair-260620",
+  "opsCommit": "5c037c3",
+  "adrsProposalRef": "proposal/gen2-handoff-evidence-260620",
+  "adrsCommit": "312a2de",
+  "decision": "BLOCK",
+  "transportLane": "external-readable-public-mirror-degraded",
+  "projectSourceProof": false,
+  "canonicalSsot": false,
+  "requiredReadback": "GEN2_POLICY_BASELINE_REVIEW_READBACK.json",
+  "inputs": {
+    "baseline": "baseline/",
+    "tool": "tool/",
+    "reviewPrompt": "GEN2_BASELINE_REVIEW_INITIAL_PROMPT.md",
+    "hashManifest": "files.sha256"
+  },
+  "denies": [
+    "policy-git-retirement-approval",
+    "deletion-approval",
+    "cutover-approval",
+    "merge-approval",
+    "completion-approval",
+    "semantic-approval",
+    "canonical-write",
+    "ssot-write",
+    "project-source-proof",
+    "inline-source-body",
+    "thread-attachment",
+    "base64-fallback"
+  ]
+}

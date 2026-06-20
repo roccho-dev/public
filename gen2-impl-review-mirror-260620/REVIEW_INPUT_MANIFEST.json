@@ -1,0 +1,38 @@
+{
+  "kind": "gen2.implReview.inputManifest.v1",
+  "threadFunction": "impl-review",
+  "reviewActor": {
+    "actorId": "actor.gen2.chatgpt.impl-review.260620",
+    "roleId": "role.chatgpt.thread"
+  },
+  "workActor": {
+    "actorId": "actor.gen2.chatgpt.impl-work.260620",
+    "roleId": "role.chatgpt.thread",
+    "threadFunction": "impl-work"
+  },
+  "transportLane": "external-readable-public-mirror-degraded",
+  "projectSourceProof": false,
+  "canonicalSsot": false,
+  "inputs": {
+    "originalHandoff": "original-handoff/",
+    "implWorkOutput": "impl-work/",
+    "reviewPrompt": "IMPL_REVIEW_INITIAL_PROMPT.md",
+    "hashManifest": "files.sha256"
+  },
+  "requiredReadback": "GEN2_IMPL_REVIEW_READBACK.json",
+  "denies": [
+    "implementation-work",
+    "self-review",
+    "semantic-approval",
+    "completion-approval",
+    "merge-approval",
+    "canonical-write",
+    "cutover-approval",
+    "deletion-approval",
+    "ssot-write",
+    "project-source-proof",
+    "inline-source-body",
+    "thread-attachment",
+    "base64-fallback"
+  ]
+}
